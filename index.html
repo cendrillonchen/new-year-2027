@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071931">
+<meta name="description" content="送你一片跨年的夜空。輕點一下，為新的一年放一朵煙火。">
+<meta property="og:title" content="2027 新年快樂｜一起看煙火">
+<meta property="og:description" content="送你一片跨年的夜空。點一下，放一朵煙火。">
+<meta property="og:image" content="https://cendrillonchen.github.io/new-year-2027/still.jpg">
+<meta property="og:image:width" content="448">
+<meta property="og:image:height" content="560">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="website">
+<meta name="referrer" content="no-referrer">
+<meta property="og:image:alt" content="屋頂上兩隻並肩的小貓，看著山城燈火。">
+<title>2027 新年快樂｜一起看煙火</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffd173' d='M12 0 Q13 11 24 12 Q13 13 12 24 Q11 13 0 12 Q11 11 12 0'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="night.jpg">
+<style>
+:root{color-scheme:dark;--cream:#fff0c3;--gold:#f6cb85;--ink:#081933;--song:"Songti TC","Songti SC","BiauKai","Kaiti TC","DFKai-SB","Noto Serif TC","Noto Serif CJK TC","PMingLiU",serif}
+*{box-sizing:border-box}
+body,html{width:100%;height:100%;padding:0;margin:0;overflow:hidden;background:var(--ink)}
+body{font-family:var(--song);color:var(--cream);-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+button{font:inherit;border:0;cursor:pointer;padding:0;background:none;color:inherit;outline-offset:5px;touch-action:manipulation}
+button:focus-visible{outline:2px solid #fff4cc}
+button[hidden]{display:none!important}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+#night{position:relative;isolation:isolate;overflow:hidden;width:100%;height:100%;height:100dvh;max-width:235vh;margin:auto;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;cursor:crosshair;background:radial-gradient(ellipse 86% 65% at 50% 57%,#0d4d66,#071831)}
+.scene{position:absolute;bottom:0;left:50%;width:max(100%,112vh);height:100%;transform:translateX(-50%);pointer-events:none}
+.scene img{position:absolute;bottom:0;width:100%;height:100%;display:block}
+.scene:after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 34% 33% at 50% 21%,#00122761,transparent),linear-gradient(#000a210c,transparent 55%)}
+#sky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen}
+header{position:absolute;text-align:center;left:0;right:0;top:8%;pointer-events:none;text-shadow:0 1px 10px #06152b}
+h1,p{margin:0;font-weight:400}
+.english{display:flex;justify-content:center;align-items:center;gap:1em;font:500 clamp(12px,min(2.9vw,1.78vh),18px)/1.25 Georgia,"Times New Roman",serif;letter-spacing:.32em;color:#ffe0a2}
+.english span{display:block;width:clamp(20px,3.9vw,70px);height:1px;position:relative;background:linear-gradient(90deg,transparent,#e4b771)}
+.english span:last-child{transform:scaleX(-1);margin-left:-.32em}
+.english span:after{content:"";width:5px;height:5px;background:#ffe0a2;position:absolute;right:0;top:-2px;transform:rotate(45deg)}
+.year{width:min(63vw,43vh,570px);margin:1.9vh auto 1.5vh;display:block;filter:drop-shadow(0 2px 10px #efa54233)}
+.glint{animation:glow 3.6s ease-in-out infinite;transform-origin:161px 75px}
+@keyframes glow{50%{opacity:.65;transform:scale(.66)}}
+.zh{display:inline-block;line-height:1.3;font-size:clamp(23px,min(7.5vw,3.9vh),56px);color:#ffe7ae;letter-spacing:.46em;padding-left:.46em;font-weight:500}
+.invitation{position:absolute;top:42%;left:50%;width:100%;display:grid;justify-items:center;align-items:center;transform:translate(-50%,-50%);pointer-events:none;text-align:center}
+.invitation>*{grid-area:1 / 1}
+#launch{pointer-events:auto;display:flex;align-items:center;gap:.48em;font-size:clamp(16px,2.1vh,22px);color:#ffedc1;letter-spacing:.09em;line-height:1.4;background:linear-gradient(130deg,#152f41ae,#071c30b0);padding:.68em 1.4em .68em 1.15em;border-radius:40px;border:1px solid #ffd38ad6;box-shadow:0 0 21px #ffbb471c,inset 0 0 12px #ffb96312;transition:opacity .3s,transform .3s,background-color .3s;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+#launch svg{width:1.36em;height:1.36em;color:#ffda8c}
+@media(hover:hover){#launch:hover,.orb:hover{background-color:#86634180;transform:translateY(-2px)}}
+#launch:active,.orb:active{transform:scale(.94)}
+#wish{font-size:clamp(17px,min(4.8vw,2.65vh),31px);line-height:1.65;letter-spacing:.1em;color:#fff3d3;text-shadow:0 1px 4px #001928,0 0 12px #001628,0 0 22px #001628;white-space:pre-line;padding-left:.1em;opacity:0;transform:translateY(7px);transition:opacity .55s,transform .55s}
+.opened #launch{opacity:0;pointer-events:none;transform:scale(1.07)}
+.opened #wish.show{opacity:1;transform:translateY(0)}
+#hint{position:absolute;pointer-events:none;bottom:max(3.5%,env(safe-area-inset-bottom));font-family:system-ui,sans-serif;font-size:14px;line-height:1.5;letter-spacing:.12em;left:50%;transform:translateX(-50%);width:max-content;color:#fff3cf;opacity:0;padding:.42em 1.1em;background:#05172fbd;border-radius:26px;transition:opacity .5s}
+#hint.show{opacity:1}
+.orb{width:44px;height:44px;top:calc(16px + env(safe-area-inset-top));position:absolute;display:grid;place-items:center;border:1px solid #ffd89955;border-radius:50%;background:#0919314d;color:#ffe7b5;transition:transform .2s,background-color .2s}
+#audio{right:calc(18px + env(safe-area-inset-right))}
+#reset{left:calc(18px + env(safe-area-inset-left))}
+#audio[aria-pressed=true] .off,#audio[aria-pressed=false] .on{display:none}
+#cats{position:absolute;bottom:4%;left:50%;transform:translateX(-50%);width:max(16%,17vh);height:26%;border-radius:45%}
+@media(max-aspect-ratio:6/5){
+ .scene{width:135vh;height:90%;height:90dvh;width:135dvh}
+ .scene img{-webkit-mask-image:linear-gradient(transparent,#000 18%);mask-image:linear-gradient(transparent,#000 18%)}
+ .scene:after{background:radial-gradient(ellipse 26% 37% at 50% 17%,#0012275e,transparent)}
+ header{top:10%}
+ .invitation{top:43.5%}
+}
+@media(max-aspect-ratio:4/5){
+ .scene{height:75%;width:112.5vh;width:112.5dvh}
+ header{top:max(11%,calc(40px + env(safe-area-inset-top)))}
+ .year{width:min(65vw,38vh);margin:2.2vh auto 1.9vh}
+ .invitation{top:44%}
+ .orb{top:calc(10px + env(safe-area-inset-top))}
+ #audio{right:12px}#reset{left:12px}
+ #cats{height:21%}
+}
+@media(max-height:540px) and (orientation:landscape){
+ header{top:4%}.year{width:39vh;margin:1vh auto}.zh{font-size:clamp(16px,4.9vh,24px)}
+ .english{font-size:12px}.invitation{top:40%}#launch{font-size:14px;padding:.48em 1.05em}#wish{font-size:16px;line-height:1.42}
+ .orb{top:10px}#hint{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+body{font-family:var(--song);background:#07182b}
+[hidden]{display:none!important}
+button{-webkit-tap-highlight-color:transparent}
+#arrival,#compose{inset:0;position:fixed;display:grid;place-items:center;overflow-y:auto;overscroll-behavior:contain;z-index:4;font-family:system-ui,"PingFang TC","Microsoft JhengHei",sans-serif;padding:max(16px,env(safe-area-inset-top)) 15px max(16px,env(safe-area-inset-bottom));min-height:0}
+#arrival{isolation:isolate;background-color:#0a2037;transition:opacity .45s ease,visibility .45s}
+#arrival::before{content:"";position:fixed;inset:-28px;z-index:-2;background:url("night.jpg") center 56% /cover no-repeat;filter:blur(16px);transform:scale(1.08)}
+#arrival::after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 48%,#0d49603b,#061224ae 78%),linear-gradient(#08172a88,transparent 62%,#010d1fad)}
+.postcard{width:min(89vw,410px,calc(74vh - 98px));width:min(89vw,410px,calc((100dvh - 162px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * .786));border-radius:22px;max-width:100%;min-width:min(85vw,255px);background:#081e34;overflow:hidden;box-shadow:0 24px 86px #010a1990,0 0 0 1px #ffe9ac47;transition:transform .6s cubic-bezier(.4,.04,.52,1),opacity .32s}
+#picture{display:block;width:100%;height:auto;aspect-ratio:4/5;overflow:hidden;position:relative}
+#picture:focus-visible{outline-offset:-5px}
+#illustration{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+#picture:after{content:"";position:absolute;inset:auto 0 0;height:8%;background:linear-gradient(transparent,#081e34aa)}
+.inlay{padding:13px 18px 18px}
+#dedication{font-family:var(--song);font-size:clamp(16px,4.4vw,19px);letter-spacing:.055em;line-height:1.45;text-align:center;color:#ffe8bb;margin:0 0 15px;min-height:1.45em;text-wrap:balance}
+.card-actions{display:flex;gap:10px}
+.card-actions button,.gold,#shareCard{display:flex;gap:7px;align-items:center;justify-content:center;font-weight:550;font-size:16px;letter-spacing:.04em;min-height:46px;border-radius:12px;transition:filter .2s,transform .25s,background-color .3s}
+.gold{background:linear-gradient(105deg,#f5cd87,#ffedb2 50%,#f6cf87);color:#142432;box-shadow:inset 0 1px 0 #fff1bd}
+.gold:disabled{opacity:.63;cursor:wait}
+#enterCard{flex:1}
+#resend{color:#ffe3a7;background:#0f2d45;border:1px solid #b9a78366;padding:0 16px}
+.card-actions svg,#shareCard svg,#compose svg,#exitCard svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.6}
+@media(hover:hover){.gold:hover,#resend:hover{filter:brightness(1.09);transform:translateY(-1px)}.extras button:hover{color:white}}
+.gold:active,#resend:active{transform:scale(.95)}
+body.play #arrival{visibility:hidden;opacity:0;pointer-events:none}
+body.play .postcard{transform:scale(1.16);opacity:0}
+#night{opacity:0;transition:opacity .44s ease;pointer-events:none}
+body.play #night{opacity:1;pointer-events:auto}
+#reset,#launch{display:none!important}
+#exitCard{left:max(14px,env(safe-area-inset-left))}
+#shareCard{right:max(14px,env(safe-area-inset-right));width:auto;min-height:44px;height:44px;border-radius:30px;min-width:86px;font-family:system-ui,"PingFang TC",sans-serif;font-size:15px}
+#audio{right:calc(max(14px,env(safe-area-inset-right)) + 96px)}
+#audio,#shareCard,#exitCard{top:calc(10px + env(safe-area-inset-top));z-index:1}
+#petAreas{position:absolute;pointer-events:none;inset:0}
+.scene:after{pointer-events:none}
+#night:focus{outline:none}
+#arrival,#compose{align-items:safe center}
+#cats,#blackCat{position:absolute;width:9.2%;height:31%;bottom:3.2%;transform:none;pointer-events:auto;border-radius:42%;cursor:pointer}
+#cats{left:49.6%}#blackCat{left:39.5%;width:10.1%;height:35%}
+#hint{font-size:14px;max-width:95%;text-align:center;letter-spacing:.04em;bottom:calc(3% + env(safe-area-inset-bottom))}
+#compose{z-index:6;background:#010c1ab8;backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px)}
+.paper{position:relative;width:min(386px,100%);padding:26px 20px 11px;background:linear-gradient(160deg,#10304b,#081d34);box-shadow:0 1px 0 #ffe9bd41 inset,0 26px 80px #0005;text-align:center;border-radius:23px;animation:reveal .29s ease-out}
+@keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+#shut{position:absolute;display:grid;place-items:center;width:44px;height:44px;right:6px;top:5px;color:#d0dce3}
+h2{font:normal 26px/1.3 var(--song);letter-spacing:.13em;margin:0 0 6px;padding-left:.13em}
+.sub{font-size:15px;line-height:1.6;color:#d1dce2}
+.swatch{border:1px solid #b1bfcc33;background:#05192f;border-radius:14px;overflow:hidden;margin-top:19px}
+#skyline{display:block;width:100%;height:clamp(88px,19vh,155px);object-fit:cover;object-position:center 89%}
+#choose{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;padding:9px 0 3px}
+#choose button{display:grid;place-items:center;height:58px}
+#selection{font:normal clamp(16px,4.7vw,20px)/1.5 var(--song);white-space:pre-line;color:#fff1d4}
+#track{height:24px;display:flex;justify-content:center;align-items:flex-start;gap:7px;padding-top:5px}
+#track span{display:block;width:5px;height:5px;border-radius:50%;background:#aabcc355}
+#track .selected{background:#ffd889}
+@media(max-width:360px){.paper{padding-inline:12px}#selection{font-size:16px}#choose{grid-template-columns:39px 1fr 39px}}
+@media(max-height:455px) and (orientation:landscape){#wish{font-size:14px;line-height:1.34}.invitation{top:43%}}
+#status{font-size:14px;line-height:1.55;color:#d1e1eb;font-weight:400;margin:16px 1px 13px;text-wrap:balance}
+#forward{width:100%;min-height:48px}
+.extras{display:flex;justify-content:space-evenly;align-items:center;margin-top:4px}
+.extras button{color:#ffe6b8;font-size:15px;min-height:44px;padding:0 8px}
+@media(max-width:520px){.inlay{padding-inline:13px}#resend{padding:0 13px}.card-actions button{font-size:15px}}
+@media(max-height:620px) and (orientation:portrait){.postcard{min-width:0;width:min(84vw,max(242px,calc(77dvh - 113px)))}.inlay{padding:9px 11px 13px}#dedication{font-size:16px;margin-bottom:9px}.card-actions{gap:6px}.card-actions button{gap:4px;font-size:14px}#resend{padding:0 9px}}
+@media(max-height:550px) and (orientation:landscape){
+ .postcard{display:flex;align-items:center;width:min(86vw,650px,180vh);border-radius:16px}
+ #picture{width:min(42vw,70vh);flex-shrink:0}
+ .inlay{flex:1;padding:12px}.card-actions{flex-direction:column}#dedication{margin-bottom:18px}
+ .paper{padding:14px 20px 6px;width:min(90vw,460px)}
+ #skyline,.sub{display:none}
+ .swatch{margin-top:8px}#status{margin:9px auto}.extras{margin:0}
+ h2{font-size:21px}#shareCard{min-width:44px;font-size:0;gap:0}#audio{right:calc(max(14px,env(safe-area-inset-right)) + 52px)}
+}
+@media (max-height:700px) and (orientation:portrait){header{top:max(11%,calc(58px + env(safe-area-inset-top)))}}
+@media(prefers-reduced-motion:reduce){#arrival,.postcard,#night,.paper{animation:none;transition:none}}
+
+#permalink{display:block;border-radius:9px;background:#081a2f;color:#f7e6c7;border:1px solid #d7b36e50;margin:0 0 10px;width:100%;min-width:0;text-align:left;padding:9px 11px;font:16px/1.4 system-ui,sans-serif;cursor:text}
+#status{font-size:15px;margin:13px 0 10px}
+#choose button,#choose p{min-width:0}
+#choose p{overflow-wrap:anywhere}
+.paper{min-width:0}
+.extras button{padding:0 5px}
+@media (max-height:655px){#skyline{height:72px}.paper{padding-top:17px}.swatch{margin-top:9px}.sub{display:none}#status{font-size:14px;margin:9px auto}#permalink{padding:6px 9px}}
+@media (max-height:390px){#track{display:none}#choose{padding-top:2px}#permalink{height:30px;margin-bottom:6px}#forward{min-height:42px}.extras button{min-height:36px}#status{margin:6px auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <defs>
+    <symbol id="sendShape" viewBox="0 0 24 24"><path d="M21 3 3 10l7 3.5L14 21l7-18ZM10 13.5 21 3"/></symbol>
+    <symbol id="burstShape" viewBox="0 0 24 24"><path d="M12 2v4m0 12v4M2 12h4m12 0h4M5 5l3 3m8 8 3 3M5 19l3-3m8-8 3-3M12 10v4m-2-2h4"/></symbol>
+  </defs>
+</svg>
+<section id="arrival" aria-label="新年賀卡封面">
+  <div class="postcard">
+    <button id="picture" aria-label="打開賀卡，一起放煙火" type="button">
+      <picture><source media="(prefers-reduced-motion: reduce)" srcset="still.jpg"><img id="illustration" src="cover.png" width="480" height="600" alt="2027 新年快樂，兩隻貓在山城的屋頂看煙火"></picture>
+    </button>
+    <div class="inlay">
+      <p id="dedication">今夜的煙火，留了幾朵給你。</p>
+      <div class="card-actions">
+        <button id="enterCard" class="gold" type="button"><svg aria-hidden="true"><use href="#burstShape"/></svg>一起放煙火</button>
+        <button id="resend" type="button"><svg aria-hidden="true"><use href="#sendShape"/></svg>轉送</button>
+      </div>
+    </div>
+  </div>
+</section>
+<main id="night" aria-label="一起看煙火" inert aria-hidden="true">
+  <div class="scene"><img src="night.jpg" draggable="false" alt="兩隻小貓並肩坐在屋頂上，望著遠方海面上的燈火。">
+    <div id="petAreas">
+      <button id="blackCat" aria-label="摸摸黑貓" type="button"></button>
+      <button id="cats" aria-label="摸摸白貓" type="button"></button>
+    </div>
+  </div>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <header>
+    <p class="english" lang="en"><span></span>HAPPY NEW YEAR<span></span></p>
+    <h1><span class="sr">2027 </span>
+      <svg class="year" viewBox="0 0 423 151" fill="url(#foil)" aria-hidden="true">
+        <defs>
+          <linearGradient id="foil" x2="0" y2="1">
+            <stop stop-color="#ffecae"/><stop offset=".27" stop-color="#fff6d1"/><stop offset=".56" stop-color="#f7c36e"/><stop offset=".81" stop-color="#ffefb8"/><stop offset="1" stop-color="#e7a650"/>
+          </linearGradient>
+          <path id="two" d="M7 44C7 23 25 7 50 7C76 7 92 21 92 43C92 68 69 83 45 102L17 125H66C83 125 89 121 95 103L99 104L92 141H4V136C13 125 27 111 41 97C59 79 71 62 71 42C71 24 64 11 47 11C30 11 17 20 15 34C29 29 35 50 21 55C13 58 7 52 7 44Z"/>
+          <path id="glint" d="M0 -18C1.5 -5 3 -2 13 0C3 2 1.5 5 0 18C-1.5 5 -3 2 -13 0C-3 -2 -1.5 -5 0 -18Z"/>
+        </defs>
+        <use href="#two"/>
+        <path fill-rule="evenodd" d="M161 6C193 6 212 37 212 75C212 117 190 144 161 144C131 144 110 117 110 75C110 35 130 6 161 6ZM161 10C139 10 132 38 132 75C132 112 139 140 161 140C183 140 190 112 190 75C190 38 183 10 161 10Z"/>
+        <use href="#glint" class="glint" x="161" y="75"/>
+        <use href="#two" x="219"/>
+        <path d="M330 4H334C336 10 339 10 349 10H419V14C389 61 376 105 374 141H352C355 109 383 62 407 27H353C337 27 333 31 326 51L322 50Z"/>
+      </svg>
+      <span class="zh">新年快樂</span>
+    </h1>
+  </header>
+  <div class="invitation">
+    <button id="launch" type="button" aria-label="點一下，放煙火">
+      <svg viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round">
+        <path d="M13 15Q14 7 19 5M13 15Q10 7 6 7M13 15Q19 11 23 14M13 15Q6 13 4 18M13 15Q18 17 18 21M13 15Q13 20 9 24"/>
+        <path d="M12 3v2m10 3h2m-1 11v1M3 12h1m3 8h.4M14 24v1"/>
+      </svg>
+      點一下，放煙火
+    </button>
+    <p id="wish" aria-live="polite" aria-atomic="true"></p>
+  </div>
+  <button id="audio" class="orb" type="button" aria-label="開啟煙火聲" aria-pressed="false">
+    <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M3 9H7L12 5V19L7 15H3Z"/>
+      <path class="off" d="M16 10l5 5m0-5-5 5"/>
+      <path class="on" d="M16 8Q20 12 16 16M19 5Q26 12 19 19"/>
+    </svg>
+  </button>
+  <button id="reset" class="orb" type="button" aria-label="回到賀卡封面" hidden>
+    <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5v6h6M4 11a8 8 0 1 1 2 7"/></svg>
+  </button>
+  <button id="exitCard" class="orb" type="button" aria-label="回到收件封面"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg></button>
+  <button id="shareCard" class="orb" type="button"><svg aria-hidden="true"><use href="#sendShape"/></svg>轉送</button>
+  <div id="hint" aria-hidden="true">點夜空放煙火，摸摸貓也有驚喜</div>
+</main>
+<section id="compose" role="dialog" aria-label="轉送賀卡" aria-modal="true" hidden>
+  <div class="paper">
+    <button id="shut" type="button" aria-label="關閉轉送選單"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 4 12 12M4 16 16 4"/></svg></button>
+    <h2>送一片夜空</h2>
+    <p class="sub">選一句祝福，放進對方的賀卡裡。</p>
+    <div class="swatch">
+      <img id="skyline" alt="" src="still.jpg">
+      <div id="choose">
+        <button id="previous" aria-label="上一句祝福" type="button"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m11 3-6 6 6 6"/></svg></button>
+        <p id="selection" aria-live="polite"></p>
+        <button id="next" aria-label="下一句祝福" type="button"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m7 3 6 6-6 6"/></svg></button>
+      </div>
+      <div id="track" aria-hidden="true"></div>
+    </div>
+    <p id="status" role="status" aria-live="polite"></p>
+    <input id="permalink" type="url" aria-label="賀卡網址" readonly spellcheck="false" autocomplete="off">
+    <button type="button" class="gold" id="forward">複製賀卡網址</button>
+    <div class="extras">
+      <button id="savePhoto" type="button">存成靜態圖</button>
+      <button id="otherView" type="button">預覽賀卡</button>
+    </div>
+  </div>
+</section>
+<script>
+window.GREETING=Object.freeze({
+  wishes:Object.freeze([
+    '今夜的煙火，\n留了幾朵給你。',
+    '願你想見的人，\n也正往你這裡走來。',
+    '願你走過很遠的路，\n回家總有一盞燈。',
+    '願你有空做喜歡的事，\n也有人聽你說。',
+    '願新的一年，\n好事都成雙，像我們。',
+    '今年，換我先說。\n新年快樂，好想見你。'
+  ])
+});
+
+</script>
+<script>
+(() => {
+  'use strict';
+  const el = id => document.getElementById(id);
+  const main=el('night'), canvas=el('sky'), ctx=canvas.getContext('2d');
+  const launch=el('launch'), reset=el('reset'), cats=el('cats'), audio=el('audio');
+  const wish=el('wish'), hint=el('hint');
+  const motion=matchMedia('(prefers-reduced-motion: reduce)');
+  const tau=Math.PI*2, rnd=Math.random, range=(min,max)=>min+(max-min)*rnd();
+  const cap=(v,lo,hi)=>Math.max(lo,Math.min(v,hi));
+  const colors=[
+    ['#ffab4c','#ffcf71','#ffedab','#fff5cc'],
+    ['#ff6255','#ff8861','#ffc176','#ffe6b6'],
+    ['#65dbf0','#8de6ee','#ffe4a2','#e8fffa'],
+    ['#ff87a1','#ffb6a8','#ffd690','#fff1c6'],
+    ['#cf9eff','#efaeec','#ffdfab','#fff0e5']
+  ];
+  const messages=window.GREETING.wishes;
+  let active=false;
+  const secret='明年，也一起看煙火吧。';
+  let W,H,ratio,view,opening=true,sequence=0,index=0,changed=-10000,firstTime=0;
+  let fx=[],stars=[],art=[],raf=0,prev=0,hot=0,openingStart=0,showTimer,hintTimer,clearTimer;
+  let sound,noise,master;
+  function toggleAudio(){
+    try{
+      const Sound=window.AudioContext||window.webkitAudioContext;
+      if(!sound){
+        sound=new Sound();
+        master=sound.createGain(); master.gain.value=.38;master.connect(sound.destination);
+        noise=sound.createBuffer(1,Math.ceil(sound.sampleRate*2),sound.sampleRate);
+        const data=noise.getChannelData(0);
+        for(let i=0;i<data.length;i++)data[i]=rnd()*2-1;
+      }
+      const enabled=audio.getAttribute('aria-pressed')!=='true';
+      if(enabled) sound.resume();
+      master.gain.setTargetAtTime(enabled?.38:0,sound.currentTime,.015);
+      audio.setAttribute('aria-pressed',String(enabled));
+      audio.setAttribute('aria-label',enabled?'關閉煙火聲':'開啟煙火聲');
+      if(enabled) crackle(.37);
+    }catch{audio.hidden=true}
+  }
+  // A short filtered noise burst followed by scattered cinders. No audio loads.
+  function crackle(strength){
+    if(!sound||audio.getAttribute('aria-pressed')!=='true')return;
+    const now=sound.currentTime;
+    const hit=(t,len,hz,level,filter)=>{
+      const n=sound.createBufferSource(),b=sound.createBiquadFilter(),g=sound.createGain();
+      n.buffer=noise;b.type=filter;b.frequency.value=hz;b.Q.value=.8;
+      n.connect(b);b.connect(g);g.connect(master);
+      g.gain.setValueAtTime(.00001,t);g.gain.exponentialRampToValueAtTime(level*strength,t+.009);
+      g.gain.exponentialRampToValueAtTime(.00001,t+len);
+      n.start(t,rnd()*.25,len+.03);
+    };
+    hit(now,.22,900,.54,'bandpass');hit(now+.012,1.28,162,2.6,'lowpass');
+    for(let i=0;i<13;i++)hit(now+range(.15,.8),range(.04,.13),range(950,4300),range(.024,.086),'bandpass');
+  }
+  audio.onclick=toggleAudio;
+  if(!window.AudioContext&&!window.webkitAudioContext)audio.hidden=true;
+
+  function halo(c,x,y,r,col,a){
+    if(a<=0)return;
+    const gradient=c.createRadialGradient(x,y,0,x,y,r);
+    gradient.addColorStop(0,col);gradient.addColorStop(.23,col+'66');gradient.addColorStop(1,col+'00');
+    c.globalAlpha=a;c.fillStyle=gradient;c.fillRect(x-r,y-r,r*2,r*2);
+  }
+  function dot(c,x,y,r,color,a){
+    c.globalAlpha=a;c.fillStyle=color;c.beginPath();c.arc(x,y,r,0,tau);c.fill();
+  }
+  function spark(c,x,y,r,color,a){
+    c.globalAlpha=a;c.fillStyle=color;c.beginPath();
+    c.moveTo(x,y-r*1.4);c.quadraticCurveTo(x+r*.07,y-r*.07,x+r,y);
+    c.quadraticCurveTo(x+r*.07,y+r*.07,x,y+r*1.4);
+    c.quadraticCurveTo(x-r*.07,y+r*.07,x-r,y);c.quadraticCurveTo(x-r*.07,y-r*.07,x,y-r*1.4);c.fill();
+  }
+  // Layered fine-point fireworks, drawn once at the local pixel density.
+  function bloom(x,y,r,palette){
+    const s=document.createElement('canvas'),d=r*2.6;
+    s.width=s.height=Math.ceil(d*ratio);
+    const c=s.getContext('2d');
+    c.scale(ratio,ratio);c.translate(d/2,d/2);
+    const unit=cap(r/135,.55,1.5);
+    c.lineCap='round';
+    halo(c,0,0,r,palette[0],.14);
+    for(let k=0;k<3;k++){
+      const n=[49,31,20][k],scale=[1,.73,.41][k];
+      for(let j=0;j<n;j++){
+        const a=(j+range(-.21,.21))*tau/n,span=r*range(.84,1.05)*scale;
+        const dx=Math.cos(a)*span,dy=Math.sin(a)*span,curve=span*range(.05,.22);
+        const col=palette[Math.floor(range(0,4))],part=range(.07,.32);
+        c.strokeStyle=col;c.globalAlpha=range(.56,1);c.lineWidth=unit*range(.65,1.7);
+        const end=range(.52,.97);
+        c.beginPath();c.moveTo(dx*part,dy*part+curve*part*part);
+        c.quadraticCurveTo(dx*(part+end)*.5,dy*(part+end)*.5+curve*part*end,dx*end,dy*end+curve*end*end);c.stroke();
+        for(let f=end+.028;f<1.16;f+=range(.04,.085)){
+          const u=dx*f+range(-1,1),v=dy*f+curve*f*f+range(-1,1);
+          dot(c,u,v,range(.65,1.85)*unit,col,range(.65,1));
+          if(rnd()<.18)halo(c,u,v,5.5*unit,col,.56);
+        }
+        if(rnd()<.10)spark(c,dx,dy+curve,range(2.25,5)*unit,'#fff1ac',.96);
+      }
+    }
+    halo(c,0,0,r*.32,palette[1],.56);
+    spark(c,0,0,r*.12,'#fff6cb',1);dot(c,0,0,r*.028,'#fffdea',1);
+    return {s,x,y,d};
+  }
+  function resize(){
+    const rect=main.getBoundingClientRect();
+    W=rect.width;H=rect.height;if(!W||!H)return;
+    ratio=Math.min(2,devicePixelRatio||1,Math.sqrt(3200000/W/H));
+    canvas.width=Math.floor(W*ratio);canvas.height=Math.floor(H*ratio);
+    ctx.setTransform(ratio,0,0,ratio,0,0);ctx.lineCap='round';
+    view=Math.min(H,W*.92);
+    const tall=W/H<.81,mid=W/H<1.15;
+    art=tall?[
+      bloom(W*.135,H*.36,Math.min(W*.15,H*.081),colors[0]),
+      bloom(W*.89,H*.334,Math.min(W*.115,H*.07),colors[1])
+    ]:[
+      bloom(W*(mid?.134:.204),H*.22,Math.min(W*.129,H*.175),colors[0]),
+      bloom(W*(mid?.86:.79),H*.267,Math.min(W*.111,H*.142),colors[1]),
+      bloom(W*(mid?.774:.701),H*.119,Math.min(W*.042,H*.064),colors[0])
+    ];
+    stars=Array.from({length:cap(Math.round(W*H/6700),55,175)},(_,i)=>({
+      x:rnd()*W,y:rnd()*(tall?.59:.48)*H,r:i%10===0?range(2.2,4.7):range(.5,1.25),
+      t:range(0,tau),speed:range(.55,1.7),warm:rnd()>.2
+    }));
+    fx=[];paint(performance.now());wake();
+  }
+  function rocket(x,y,wait,kind,scale=1,heart=false){
+    const rays=[],r=Math.min(H*.232,W*.263)*scale,pal=colors[kind%colors.length];
+    const count=heart?104:W<600?83:121;
+    for(let i=0;i<count;i++){
+      const theta=tau*i/count+range(-.016,.016),mult=heart?range(.97,1.02):range(.82,1.12)*(i%3===0?range(.38,.78):1);
+      let xx=heart?Math.sin(theta)**3:Math.sin(theta);
+      let yy=heart?-(13*Math.cos(theta)-5*Math.cos(theta*2)-2*Math.cos(theta*3)-Math.cos(theta*4))/16:Math.cos(theta);
+      if(heart==='paw'){
+        if(i<40){
+          const a=tau*i/40;
+          xx=.61*Math.cos(a)*(1+.22*Math.sin(a));
+          yy=.38+.46*Math.sin(a)+.08*Math.cos(a*4);
+        }else{
+          const toe=Math.floor((i-40)/16),a=tau*(i-40)/16;
+          xx=[-.73,-.26,.26,.73][toe]+.172*Math.cos(a)+(toe-1.5)*.045*Math.sin(a);
+          yy=[-.21,-.57,-.57,-.21][toe]+.263*Math.sin(a);
+        }
+      }
+      rays.push({x:xx*mult*r,y:yy*mult*r,life:range(1.14,1.93),bend:range(-.032,.032)*r,
+        seed:rnd()*12,col:pal[Math.floor(rnd()*4)],size:range(.8,1.9),weight:(heart?.084:range(.11,.2))*r});
+    }
+    const start=performance.now()+wait;
+    fx.push({x,y,heart,sx:W*range(.35,.65),sy:H*(W/H<.81?.645:.555),r,rays,pal,
+      start,burst:start+(motion.matches?0:range(335,525)),heard:false});
+    if(fx.length>10)fx.shift();
+    wake();
+  }
+  const travel=t=>1-Math.exp(-3.1*t);
+  function fly(f,now){
+    const age=(now-f.burst)/1000;
+    if(now<f.start)return;
+    if(age<0){
+      const t=(now-f.start)/(f.burst-f.start);
+      for(let j=0;j<22;j++){
+        let u=t-j*.011;
+        if(u<0)break;
+        const x=f.sx+(f.x-f.sx)*u+Math.sin(u*Math.PI)*8+range(-.7,.7),y=f.sy+(f.y-f.sy)*u*(1.68-.68*u);
+        if(!j)halo(ctx,x,y,13,'#ffc15d',.75);
+        dot(ctx,x,y,1.85-j*.065,'#fff3bf',1-j/22);
+      }
+      return;
+    }
+    if(!f.heard){f.heard=true;if(age<.22)crackle(.86)}
+    if(motion.matches){
+      for(const p of f.rays)dot(ctx,f.x+p.x,f.y+p.y,1.8,p.col,cap(1.55-age,0,1));
+      return;
+    }
+    const power=Math.exp(-age*4.6);
+    halo(ctx,f.x,f.y,f.r*1.26,f.pal[1],.34*power);
+    halo(ctx,f.x,f.y,f.r*.46,'#fff1a5',.95*power);
+    for(const p of f.rays){
+      const life=age/p.life;
+      if(life>=1)continue;
+      const twinkle=.82+.18*Math.sin(p.seed+now*.024);
+      const fade=Math.min(1,(1-life)*2.1)*twinkle;
+      const len=travel(age),tail=Math.max(0,age-.14);
+      const x=f.x+p.x*len+p.bend*age*age,y=f.y+p.y*len+p.weight*age*age;
+      ctx.globalAlpha=fade*.81;ctx.strokeStyle=p.col;ctx.lineWidth=p.size*.92;
+      ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(f.x+p.x*travel(tail)+p.bend*tail*tail,f.y+p.y*travel(tail)+p.weight*tail*tail);ctx.stroke();
+      for(let j=1;j<=4;j++){
+        const t=age-j*.061;
+        if(t<=0)break;
+        dot(ctx,f.x+p.x*travel(t)+p.bend*t*t,f.y+p.y*travel(t)+p.weight*t*t,
+          p.size*.73,p.col,fade*(1-j/5)*.75);
+      }
+      dot(ctx,x,y,p.size,p.col,fade);
+      if(p.seed<2.7){
+        halo(ctx,x,y,p.size*4,p.col,.56*fade);
+        spark(ctx,x,y,p.size*2.2,'#fff7dd',fade);
+      }
+    }
+  }
+  function paint(t){
+    ctx.clearRect(0,0,W,H);
+    for(const star of stars){
+      const a=.52+.38*Math.sin(star.t+t*.00155*star.speed);
+      if(star.r>2)spark(ctx,star.x,star.y,star.r,'#ffdf99',a);
+      else dot(ctx,star.x,star.y,star.r,star.warm?'#ffe19c':'#b8e8ff',a);
+    }
+    const faded=opening?1:motion.matches?0:cap(1-(t-firstTime)/840,0,1);
+    if(faded)art.forEach(({s,x,y,d},i)=>{
+      const size=d*(motion.matches?1:1+.012*Math.sin(t*.0018+i*5));
+      ctx.globalAlpha=faded*(motion.matches?1:.87+.11*Math.sin(t*.002+i*3));
+      ctx.drawImage(s,x-size/2,y-size/2,size,size);
+    });
+    fx=fx.filter(f=>t-f.burst<1980);
+    for(const f of fx)fly(f,t);
+    ctx.globalAlpha=1;
+  }
+  function loop(t){
+    raf=0;
+    if(document.hidden)return;
+    if(t-prev>(fx.length?15:60)){paint(t);prev=t;}
+    if(!motion.matches||fx.length)wake();
+  }
+  function wake(){if(active&&!raf&&!document.hidden)raf=requestAnimationFrame(loop)}
+  function message(body,delay){
+    clearTimeout(showTimer);wish.classList.remove('show');
+    showTimer=setTimeout(()=>{wish.textContent=body;wish.classList.add('show')},motion.matches?0:delay);
+  }
+  function play(x,y,heart=false){
+    const now=performance.now();
+    if(now-hot<90&&hot>0)return;
+    hot=now;
+    const first=opening;
+    if(first){
+      opening=false;firstTime=now;
+      main.classList.add('opened');reset.hidden=false;
+      launch.disabled=true;launch.setAttribute('aria-hidden','true');
+      if(!heart){
+        hintTimer=setTimeout(()=>hint.classList.add('show'),1750);
+        clearTimer=setTimeout(()=>hint.classList.remove('show'),5200);
+      }
+    }else{
+      clearTimeout(hintTimer);hint.classList.remove('show');
+    }
+    if(heart){
+      message(heart==='paw'?'喵，蓋個好運章！':secret,first?560:370);changed=now;
+      rocket(W*.50,H*(W/H<.81?.568:.542),0,heart==='paw'?0:3,W/H<.81?.48:.36,heart);
+    }else{
+      if(first||now-changed>2100){
+        message(messages[index++%messages.length],first?620:420);changed=now;
+      }
+      const px=cap(x,.052*W,.948*W),py=cap(y,.07*H,.84*H);
+      rocket(px,py,0,sequence++,1);
+      if(first&&!motion.matches){
+        const left=px<W*.5;
+        rocket(W*(left?.815:.183),H*.244,370,1,.74);
+        rocket(W*(left?.22:.79),H*.155,740,2,.61);
+        rocket(W*(left?.69:.31),H*.34,1040,0,.46);
+      }
+    }
+  }
+  function restart(){
+    [showTimer,hintTimer,clearTimer].forEach(clearTimeout);
+    opening=true;sequence=index=hot=0;fx=[];changed=-10000;
+    wish.classList.remove('show');hint.classList.remove('show');
+    main.classList.remove('opened');launch.removeAttribute('aria-hidden');launch.disabled=false;
+    reset.hidden=true;wish.textContent='';paint(performance.now());wake();
+  }
+  launch.onclick=()=>play(.5*W,.415*H);
+  reset.onclick=restart;cats.onclick=()=>play(0,0,true);
+  el('blackCat').onclick=()=>play(0,0,'paw');
+  main.addEventListener('click',e=>{
+    if(e.target.closest('button'))return;
+    const bounds=main.getBoundingClientRect();
+    play(e.clientX-bounds.left,e.clientY-bounds.top);
+  });
+  document.addEventListener('keydown',e=>{
+    if(!active||!el('compose').hidden)return;
+    if((e.key==='Enter'||e.key===' ')&&!e.target.closest('button')){
+      e.preventDefault();play(range(.17,.83)*W,range(.14,.45)*H);
+    }
+  });
+  document.addEventListener('visibilitychange',()=>{
+    if(document.hidden){cancelAnimationFrame(raf);raf=0}
+    else{paint(performance.now());wake()}
+  });
+  window.addEventListener('resize',resize);
+  if(motion.addEventListener)motion.addEventListener('change',resize);
+  window.skyShow={
+    start(n){
+      active=true;restart();index=n;play(.5*W,.43*H);
+    },
+    stop(){
+      active=false;cancelAnimationFrame(raf);raf=0;
+      if(audio.getAttribute('aria-pressed')==='true')toggleAudio();
+      restart();
+    }
+  };
+  resize();
+})();
+
+</script>
+<script>
+(()=>{
+  'use strict';
+  const $=id=>document.getElementById(id);
+  const {wishes}=window.GREETING;
+  const arrival=$('arrival'), night=$('night'), dialog=$('compose');
+  const status=$('status'), send=$('forward'), other=$('otherView');
+  const fromURL=()=>{
+    const params=new URLSearchParams(location.search);
+    const value=Number(params.get('wish'));
+    return {n:Number.isInteger(value)&&value>=0&&value<wishes.length?value:0,mode:params.get('open')};
+  };
+  const line=n=>wishes[n].replace('\n','');
+  let received=0,picked=0,playing=false,previousFocus,session=0,interacted=false;
+  const link=$('permalink');
+  const onMobile=/Android|iPhone|iPod|iPad|Line\//i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  function address(n){
+    const url=new URL('./',location.href);
+    if(n!==0)url.searchParams.set('wish',String(n));
+    return url.href;
+  }
+  function availability(){
+    const visible=dialog.hidden;
+    for(const [area,on] of [[night,visible&&playing],[arrival,visible&&!playing]]){
+      area.inert=!on;
+      if(on)area.removeAttribute('aria-hidden');
+      else area.setAttribute('aria-hidden','true');
+    }
+  }
+  function deliver(n){
+    received=n;
+    $('dedication').textContent=line(n);
+    if(playing)window.skyShow.stop();
+    playing=false;
+    document.body.classList.remove('play');
+    dialog.hidden=true;
+    session++;
+    availability();
+  }
+  function open(){
+    if(!dialog.hidden||playing)return;
+    interacted=true;
+    playing=true;document.body.classList.add('play');
+    availability();
+    night.setAttribute('tabindex','-1');night.focus({preventScroll:true});
+    window.skyShow.start(received);
+  }
+  function preview(){
+    deliver(picked);
+    $('picture').focus({preventScroll:true});
+  }
+  function back(){
+    if(!dialog.hidden){
+      dialog.hidden=true;session++;availability();
+      if(previousFocus)previousFocus.focus({preventScroll:true});
+    }else if(playing){
+      deliver(received);$('picture').focus({preventScroll:true});
+    }
+  }
+  function labels(){
+    link.value=address(picked);
+    status.textContent=onMobile?'在 LINE 選好友，或複製下方的網址。':'複製網址，貼到 LINE 聊天室就能玩。';
+    send.textContent=onMobile?'轉送到 LINE':'複製賀卡網址';
+    other.textContent=onMobile?'複製網址':'預覽賀卡';
+  }
+  function change(delta){
+    picked=(picked+delta+wishes.length)%wishes.length;
+    $('selection').textContent=wishes[picked];
+    $('track').replaceChildren(...wishes.map((_,i)=>{
+      const dot=document.createElement('span');
+      if(i===picked)dot.classList.add('selected');
+      return dot;
+    }));
+    labels();
+  }
+  function share(){
+    if(!dialog.hidden)return;
+    interacted=true;
+    previousFocus=playing?$('shareCard'):$('resend');
+    session++;picked=received;
+    dialog.hidden=false;
+    availability();change(0);
+    $('next').focus({preventScroll:true});
+  }
+  function selectLink(){
+    link.focus();link.select();link.setSelectionRange(0,link.value.length);
+  }
+  link.onclick=selectLink;
+  async function copy(){
+    const value=address(picked),s=session,n=picked;
+    let ok=false;
+    try{
+      if(window.isSecureContext&&navigator.clipboard){
+        await navigator.clipboard.writeText(value);ok=true;
+      }
+    }catch{}
+    if(session!==s||n!==picked||dialog.hidden)return;
+    if(!ok){
+      selectLink();
+      try{ok=document.execCommand('copy')}catch{}
+    }
+    status.textContent=ok?'已複製賀卡網址，貼到 LINE 就能玩。':'請選取下方的網址並複製。';
+  }
+  function forward(){
+    if(dialog.hidden)return;
+    if(!onMobile)return copy();
+    const text='2027 新年快樂！'+line(picked)+'\n'+address(picked);
+    location.href='https://line.me/R/share?text='+encodeURIComponent(text);
+  }
+  async function download(){
+    const still=$('skyline'),savedSession=session,n=picked;
+    const tell=text=>{if(savedSession===session&&n===picked)status.textContent=text};
+    try{
+      if(!still.naturalWidth)await still.decode();
+      if(savedSession!==session||n!==picked)return;
+      const frame=document.createElement('canvas');
+      frame.width=896;frame.height=1332;
+      const c=frame.getContext('2d');
+      c.fillStyle='#081e34';c.fillRect(0,0,896,1332);
+      c.imageSmoothingQuality='high';c.drawImage(still,0,0,896,1120);
+      const grad=c.createLinearGradient(0,1050,0,1120);
+      grad.addColorStop(0,'rgba(8,30,52,0)');grad.addColorStop(1,'#081e34');
+      c.fillStyle=grad;c.fillRect(0,1050,896,72);
+      c.fillStyle='#ffe9b8';c.textAlign='center';c.textBaseline='middle';
+      c.font='43px "Songti TC","PMingLiU","Noto Serif TC","Microsoft JhengHei",serif';
+      wishes[n].split('\n').forEach((t,i)=>c.fillText(t,448,1160+i*62,805));
+      c.fillStyle='#f7cd84';
+      for(const side of [-1,1])c.fillRect(448+side*92-60,1291,120,1.5);
+      c.translate(448,1291);c.rotate(Math.PI/4);c.fillRect(-6,-6,12,12);
+      const a=document.createElement('a');
+      a.download='2027-Wish-'+(n+1)+'.jpg';
+      a.href=frame.toDataURL('image/jpeg',.95);
+      document.body.appendChild(a);a.click();a.remove();
+      tell('已請瀏覽器下載靜態賀卡。');
+    }catch{tell('無法存圖，請改用手機截圖。')}
+  }
+  $('picture').onclick=$('enterCard').onclick=open;
+  $('resend').onclick=$('shareCard').onclick=share;
+  $('previous').onclick=()=>change(-1);$('next').onclick=()=>change(1);
+  $('exitCard').onclick=$('shut').onclick=back;
+  $('savePhoto').onclick=download;
+  other.onclick=onMobile?copy:preview;
+  send.onclick=forward;
+  dialog.addEventListener('click',e=>{if(e.target===dialog)back()});
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape'){back();return}
+    if(dialog.hidden)return;
+    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();change(e.key==='ArrowLeft'?-1:1)}
+    if(e.key==='Tab'){
+      const first=$('shut'),last=other;
+      if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+      else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+    }
+  });
+  function showFromURL(){
+    if(interacted)return;
+    const {n,mode:incoming}=fromURL();
+    deliver(n);
+    if(incoming==='play')open();
+    if(incoming==='share')share();
+  }
+  showFromURL();
+})();
+</script>
+</body>
+</html>
