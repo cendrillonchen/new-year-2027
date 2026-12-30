@@ -242,7 +242,7 @@ h2{font:normal 26px/1.3 var(--song);letter-spacing:.13em;margin:0 0 6px;padding-
     <h2>送一片夜空</h2>
     <p class="sub">選一句祝福，放進對方的賀卡裡。</p>
     <div class="swatch">
-      <img id="skyline" alt="" src="still.jpg">
+      <img id="skyline" alt="" crossorigin="anonymous" src="still.jpg">
       <div id="choose">
         <button id="previous" aria-label="上一句祝福" type="button"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m11 3-6 6 6 6"/></svg></button>
         <p id="selection" aria-live="polite"></p>
@@ -581,7 +581,7 @@ window.GREETING=Object.freeze({
   const arrival=$('arrival'), night=$('night'), dialog=$('compose');
   const status=$('status'), send=$('forward'), other=$('otherView');
   const fromURL=()=>{
-    const params=new URLSearchParams(location.search);
+    const params=new URLSearchParams(location.hostname==='htmlpreview.github.io' ? (location.hash||'').slice(1) : location.search);
     const value=Number(params.get('wish'));
     return {n:Number.isInteger(value)&&value>=0&&value<wishes.length?value:0,mode:params.get('open')};
   };
@@ -590,6 +590,11 @@ window.GREETING=Object.freeze({
   const link=$('permalink');
   const onMobile=/Android|iPhone|iPod|iPad|Line\//i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
   function address(n){
+    if(location.hostname==='htmlpreview.github.io'){
+      const preview=new URL(location.href);
+      preview.hash=n===0?'':'wish='+n;
+      return preview.href;
+    }
     const url=new URL('./',location.href);
     if(n!==0)url.searchParams.set('wish',String(n));
     return url.href;
